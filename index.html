@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self';" />
+  <title>图片阅读器</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header id="topbar">
+    <span id="folder-path">尚未选择文件夹</span>
+    <span class="hint">PgUp / PgDn 翻页 · ↑ / ↓ 跳图 · ← / → 兄弟文件夹 · Ctrl+滚轮 缩放 · 双击复位</span>
+    <span id="progress">0 / 0</span>
+    <button id="reselect">选择文件夹</button>
+  </header>
+  <main id="layout">
+    <aside id="sidebar">
+      <ul id="file-list"></ul>
+    </aside>
+    <section id="reader"></section>
+  </main>
+  <div id="empty-state">
+    <h2>👋 欢迎</h2>
+    <p>点击右上角「选择文件夹」开始浏览本地图片。</p>
+    <button id="empty-select">选择文件夹</button>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
